@@ -1,0 +1,2 @@
+**Graf komitů**<br/>
+![Snímek_obrazovky_2023-05-24_v_10.40.26](uploads/301d96c8cf81ab1f0b5707d19bfb2687/Snímek_obrazovky_2023-05-24_v_10.40.26.png)![Snímek_obrazovky_2023-05-24_v_10.40.39](uploads/db36ce0a175a851015783e7c503985ea/Snímek_obrazovky_2023-05-24_v_10.40.39.png)
