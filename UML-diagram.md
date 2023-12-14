@@ -1,0 +1,1 @@
+UML diagram z INTELLIJ IDEA
