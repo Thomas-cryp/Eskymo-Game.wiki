@@ -1,2 +1,3 @@
 **Graf komitů**<br/>
-![Snímek_obrazovky_2023-05-24_v_10.40.26](uploads/301d96c8cf81ab1f0b5707d19bfb2687/Snímek_obrazovky_2023-05-24_v_10.40.26.png)![Snímek_obrazovky_2023-05-24_v_10.40.39](uploads/db36ce0a175a851015783e7c503985ea/Snímek_obrazovky_2023-05-24_v_10.40.39.png)
+<img width="1119" alt="Snímek obrazovky 2023-12-14 v 14 55 10" src="https://github.com/Thomas-cryp/Eskymo-Game/assets/121459613/bd1a6a98-871b-490c-ae13-e50964a3d642">
+<img width="1122" alt="Snímek obrazovky 2023-12-14 v 14 54 52" src="https://github.com/Thomas-cryp/Eskymo-Game/assets/121459613/6947badc-39f3-4688-88f1-e5e8a46e7f97">
