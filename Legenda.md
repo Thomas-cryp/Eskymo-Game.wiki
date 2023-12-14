@@ -1,0 +1,7 @@
+Tvůj poklidný arktický život skončil. Ty a tvůj kmen jste nuceni opustit vaši domovinu a hledat nové útočiště, nicméně sami to nedokážete. <br/>
+Tepelný šok v rámci globálního oteplování vše změnil. Led taje pod nohama a zvěř naprosto zešílela. Teplomilné viry kontaminovaly místní jezera a tím ovládly pudy doposud klidných tvorů. Stali se z nich chladnokrevné monstra, kteří lační jen po zdravém mase, kterého na tak pustém kontinentě již moc nezbývá.  
+Váš kmen už je jeden z posledních a je potřeba se co nejrychleji evakuovat. <br/>
+Byl jsi kmenem vybrán jakožto průzkumník. Tvým úkolem je projít přes kilometry se rozléhající úžinu z malých ker a najít pomoc pro svůj kmen. Jednotlivé kry jsou spojeny malými mosty, které jsou bohužel pod nadvládou monster. Tyto nelítostné bestie je potřeba pokořit a projít přes celou úžinu až na pevninu. Pro tvé štěstí je za každým mostem iglú, které ti poslouží jako útočiště na doplnění sil a vylepšení tvé zbroje.<br/>
+Z kry není jiná cesta než přes most. Okolo kry se rozléhá oceán, který je pod nadvládou vodních bestií, které tě ihned rozcupují.<br/>
+Pokud se ti podaří dojít až tam, tvůj kmen je zachráněn. Pokud ale ne, tak je vše ztraceno. <br/>
+Hodně štěstí.
